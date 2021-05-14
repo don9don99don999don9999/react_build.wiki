@@ -34,6 +34,8 @@ sudo systemctl restart nginx
 sudo systemctl status nginx
 
 
+참조
+#https://www.hanumoka.net/2019/12/29/react-20191229-react-nginx-deploy/ 
 
 
 
